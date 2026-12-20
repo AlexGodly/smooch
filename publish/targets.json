@@ -595,7 +595,8 @@
       "26.4",
       "26.4.1"
     ],
-    "name": "Fabric/Quilt 26.4"
+    "name": "Fabric/Quilt 26.4",
+    "jar": "fabric-26.4.1"
   },
   "neoforge-26.4": {
     "loaders": [
@@ -605,7 +606,8 @@
       "26.4",
       "26.4.1"
     ],
-    "name": "NeoForge 26.4"
+    "name": "NeoForge 26.4",
+    "jar": "neoforge-26.4.1"
   },
   "forge-26.4": {
     "loaders": [
@@ -615,6 +617,7 @@
       "26.4",
       "26.4.1"
     ],
-    "name": "Forge 26.4"
+    "name": "Forge 26.4",
+    "jar": "forge-26.4.1"
   }
 }

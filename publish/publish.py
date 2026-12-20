@@ -34,7 +34,7 @@ def main(targets):
             print(f"skip {number}, already on Modrinth")
             continue
         m = meta[t]
-        jar = f"smooch-{number}.jar"
+        jar = f"smooch-{VERSION}+{m.get('jar', t)}.jar"
         deps = [{"project_id": CLOTH, "dependency_type": "optional"}]
         if "fabric" in m["loaders"]:
             deps += [{"project_id": FABRIC_API, "dependency_type": "required"},
