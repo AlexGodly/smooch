@@ -585,5 +585,36 @@
       "1.12.2"
     ],
     "name": "Forge 1.12.2"
+  },
+  "fabric-26.4": {
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "game_versions": [
+      "26.4",
+      "26.4.1"
+    ],
+    "name": "Fabric/Quilt 26.4"
+  },
+  "neoforge-26.4": {
+    "loaders": [
+      "neoforge"
+    ],
+    "game_versions": [
+      "26.4",
+      "26.4.1"
+    ],
+    "name": "NeoForge 26.4"
+  },
+  "forge-26.4": {
+    "loaders": [
+      "forge"
+    ],
+    "game_versions": [
+      "26.4",
+      "26.4.1"
+    ],
+    "name": "Forge 26.4"
   }
 }
