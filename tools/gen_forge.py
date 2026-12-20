@@ -381,7 +381,8 @@ def make(mc, *, style, common, java, rng, pack, fg='[7.0.3,8)', gradle='9.5.0', 
     major = '@MAJOR@'
     write(os.path.join(d, 'src/main/resources/META-INF/mods.toml'), MODS_TOML.replace('@RANGE@', rng))
     write(os.path.join(d, 'src/main/resources/pack.mcmeta'),
-          json.dumps({"pack": {"description": "Smooch resources", "pack_format": pack}}, indent=2))
+          json.dumps({"pack": {"description": "Smooch resources", "pack_format": pack}} if pack <= 81 else
+                     {"pack": {"description": "Smooch resources", "min_format": 82, "max_format": 2147483647}}, indent=2))
     return d
 
 
